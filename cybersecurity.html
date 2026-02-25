@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <style>
+            h1{
+                text-align:center;
+                color:darkslategray;}
+            h2{ 
+                text-align: center;
+                border-radius: 10px;
+                color: darkslategrey;
+                border: 1px solid darkgrey;
+                padding: 15px;}
+
+            img {
+                text-align:center;
+                border-radius: 10px;
+                width: 50%;}
+
+            p {
+                font-size: 16px;
+                line-height: 1.5}
+            button{ 
+                width: 100%;
+                background: lavender;
+                color: black;
+                border: none;
+                padding: 15px;
+                font-size: 20px;
+                border-radius: 50px;
+                box-shadow: 0px 15px 20px rgba(32, 1, 43, 0.245);
+                margin: 20px 0;}
+            footer{
+                text-align: center;
+                font-size: 12px;}
+        
+        </style>
+    <body>
+        <h1>
+    Cyber Security
+</h1>
+<h2>
+Function
+</h2>
+<img src="https://www.ncsc.gov.uk/images/library/easm%20research.jpg?mpwidth=545&mlwidth=737&twidth=961&dwidth=618&dpr=2&width=640" alt=""
+width="500">
+<p>
+Cyber security helps individuals and organisations reduce the risk and impact of cyber attacks.
+Its core function is to defend the digital services and devices we rely on from online threats, which includes safeguarding the vast amounts of data and personal information stored locally or in the cloud. Cyber security also ensures that innovative and emerging technologies (such as AI) can deployed in a secure way, so the opportunities they present can be fully realised.
+<br>
+<br>
+<a href="https://www.ncsc.gov.uk/section/about-ncsc/what-is-cyber-security">
+    Learn more on National Cyber Security Centre
+</a> 
+</p>
+<button>
+    Find out more about the National Cyber Security Centre 
+</button>
+<footer>
+    Coded by
+    <a href="https://www.aichatousaidou.com/">
+        aichatousaidou.com
+    </a>
+</footer>
+
+<script>
+    function subscribe () {
+        let name = prompt(`What is your name?`);
+        prompt(`What is your email address?`);
+
+        alert(`Thanks ${name}, We'll be in touch!`);
+    }
+
+    let button = document.querySelector(`button`);
+    button.addEventListener(`click`, subscribe);
+
+</script>
+    </body>
+
+</html>
